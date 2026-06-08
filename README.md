@@ -9,12 +9,12 @@ Aplicación Android desarrollada con **Jetpack Compose** para la Unidad 4 del cu
 * **UI con Material 3**: Tarjetas adaptables con `LazyColumn`, chips de metadatos, lista de ingredientes con bullets y pasos numerados con círculos de color primario.
 
 ## 📄 Archivos principales
-* [MainActivity.kt](app/src/main/java/com/example/recetas/MainActivity.kt) — Punto de entrada, configura el tema y monta el NavHost
-* [RecetasViewModel.kt](app/src/main/java/com/example/recetas/viewmodel/RecetasViewModel.kt) — Lógica de negocio con StateFlow y selección de receta
-* [RecetasNavHost.kt](app/src/main/java/com/example/recetas/navigation/RecetasNavHost.kt) — Configuración del NavHost y rutas selladas
-* [ListaRecetasScreen.kt](app/src/main/java/com/example/recetas/ui/home/ListaRecetasScreen.kt) — Pantalla Home con LazyColumn y tarjetas de recetas
-* [DetalleRecetaScreen.kt](app/src/main/java/com/example/recetas/ui/detail/DetalleRecetaScreen.kt) — Pantalla de detalle con ingredientes y pasos de preparación
-* [Receta.kt](app/src/main/java/com/example/recetas/data/Receta.kt) — Data class y datos de muestra (6 recetas mexicanas)
+* [MainActivity.kt](app/src/main/java/com/example/recipeapp/MainActivity.kt) — Punto de entrada, configura el tema y monta el NavHost
+* [RecipesViewModel.kt](app/src/main/java/com/example/recipeapp/viewmodel/RecipesViewModel.kt) — Lógica de negocio con StateFlow y selección de receta
+* [RecipesNavHost.kt](app/src/main/java/com/example/recipeapp/navigation/RecipesNavHost.kt) — Configuración del NavHost y rutas selladas
+* [RecipesListScreen.kt](app/src/main/java/com/example/recipeapp/ui/home/RecipesListScreen.kt) — Pantalla Home con LazyColumn y tarjetas de recetas
+* [RecipeDetailScreen.kt](app/src/main/java/com/example/recipeapp/ui/detail/RecipeDetailScreen.kt) — Pantalla de detalle con ingredientes y pasos de preparación
+* [Recipe.kt](app/src/main/java/com/example/recipeapp/data/Recipe.kt) — Data class y datos de muestra (6 recetas mexicanas)
 
 ## 📄 Aplicación
 La aplicación completa (ya compilada) se encuentra en el siguiente archivo:
